@@ -1,0 +1,3 @@
+# Substring patterns of URLs to skip during crawling/link checks.
+# Lines beginning with # are ignored.
+attachments/download.asp
